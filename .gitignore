@@ -1,0 +1,21 @@
+# OS / IDE
+.DS_Store
+.idea/
+.vscode/
+
+# Build outputs
+target/
+build/
+dist/
+out/
+
+# Runtime / logs
+*.log
+logs/
+tmp/
+
+# Secrets
+.env
+.env.*
+*.key
+*.pem
